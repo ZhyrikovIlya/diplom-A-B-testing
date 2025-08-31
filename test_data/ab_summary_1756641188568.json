@@ -1,0 +1,263 @@
+{
+  "A": {
+    "totals": {
+      "impressions": 1090,
+      "clicks": 120,
+      "sessions": 514,
+      "bounces": 213,
+      "conversions": 60,
+      "revenue": 631,
+      "users": 10
+    },
+    "metrics": {
+      "CTR": 0.11009174311926606,
+      "CR": 0.11673151750972763,
+      "BR": 0.4143968871595331,
+      "ARPU": 63.1
+    },
+    "arpuSamples": [
+      50,
+      70,
+      40,
+      60,
+      55,
+      65,
+      75,
+      80,
+      78,
+      58
+    ],
+    "series": [
+      {
+        "date": "2024-01-01",
+        "impressions": 100,
+        "clicks": 10,
+        "sessions": 50,
+        "bounces": 20,
+        "conversions": 5,
+        "revenue": 50
+      },
+      {
+        "date": "2024-01-02",
+        "impressions": 120,
+        "clicks": 15,
+        "sessions": 55,
+        "bounces": 25,
+        "conversions": 7,
+        "revenue": 70
+      },
+      {
+        "date": "2024-01-03",
+        "impressions": 90,
+        "clicks": 8,
+        "sessions": 40,
+        "bounces": 15,
+        "conversions": 4,
+        "revenue": 40
+      },
+      {
+        "date": "2024-01-04",
+        "impressions": 110,
+        "clicks": 12,
+        "sessions": 52,
+        "bounces": 22,
+        "conversions": 6,
+        "revenue": 60
+      },
+      {
+        "date": "2024-01-05",
+        "impressions": 95,
+        "clicks": 9,
+        "sessions": 45,
+        "bounces": 18,
+        "conversions": 5,
+        "revenue": 55
+      },
+      {
+        "date": "2024-01-06",
+        "impressions": 105,
+        "clicks": 11,
+        "sessions": 48,
+        "bounces": 19,
+        "conversions": 6,
+        "revenue": 65
+      },
+      {
+        "date": "2024-01-07",
+        "impressions": 115,
+        "clicks": 14,
+        "sessions": 56,
+        "bounces": 24,
+        "conversions": 7,
+        "revenue": 75
+      },
+      {
+        "date": "2024-01-08",
+        "impressions": 130,
+        "clicks": 16,
+        "sessions": 60,
+        "bounces": 26,
+        "conversions": 8,
+        "revenue": 80
+      },
+      {
+        "date": "2024-01-09",
+        "impressions": 125,
+        "clicks": 15,
+        "sessions": 58,
+        "bounces": 23,
+        "conversions": 7,
+        "revenue": 78
+      },
+      {
+        "date": "2024-01-10",
+        "impressions": 100,
+        "clicks": 10,
+        "sessions": 50,
+        "bounces": 21,
+        "conversions": 5,
+        "revenue": 58
+      }
+    ]
+  },
+  "B": {
+    "totals": {
+      "impressions": 1190,
+      "clicks": 139,
+      "sessions": 545,
+      "bounces": 200,
+      "conversions": 70,
+      "revenue": 731,
+      "users": 10
+    },
+    "metrics": {
+      "CTR": 0.11680672268907563,
+      "CR": 0.12844036697247707,
+      "BR": 0.3669724770642202,
+      "ARPU": 73.1
+    },
+    "arpuSamples": [
+      65,
+      85,
+      48,
+      70,
+      60,
+      72,
+      85,
+      90,
+      88,
+      68
+    ],
+    "series": [
+      {
+        "date": "2024-01-01",
+        "impressions": 110,
+        "clicks": 12,
+        "sessions": 52,
+        "bounces": 18,
+        "conversions": 6,
+        "revenue": 65
+      },
+      {
+        "date": "2024-01-02",
+        "impressions": 130,
+        "clicks": 17,
+        "sessions": 58,
+        "bounces": 26,
+        "conversions": 8,
+        "revenue": 85
+      },
+      {
+        "date": "2024-01-03",
+        "impressions": 100,
+        "clicks": 9,
+        "sessions": 42,
+        "bounces": 14,
+        "conversions": 5,
+        "revenue": 48
+      },
+      {
+        "date": "2024-01-04",
+        "impressions": 115,
+        "clicks": 14,
+        "sessions": 55,
+        "bounces": 20,
+        "conversions": 7,
+        "revenue": 70
+      },
+      {
+        "date": "2024-01-05",
+        "impressions": 105,
+        "clicks": 11,
+        "sessions": 48,
+        "bounces": 17,
+        "conversions": 6,
+        "revenue": 60
+      },
+      {
+        "date": "2024-01-06",
+        "impressions": 120,
+        "clicks": 13,
+        "sessions": 50,
+        "bounces": 18,
+        "conversions": 7,
+        "revenue": 72
+      },
+      {
+        "date": "2024-01-07",
+        "impressions": 125,
+        "clicks": 16,
+        "sessions": 60,
+        "bounces": 22,
+        "conversions": 8,
+        "revenue": 85
+      },
+      {
+        "date": "2024-01-08",
+        "impressions": 140,
+        "clicks": 18,
+        "sessions": 65,
+        "bounces": 25,
+        "conversions": 9,
+        "revenue": 90
+      },
+      {
+        "date": "2024-01-09",
+        "impressions": 135,
+        "clicks": 17,
+        "sessions": 63,
+        "bounces": 21,
+        "conversions": 8,
+        "revenue": 88
+      },
+      {
+        "date": "2024-01-10",
+        "impressions": 110,
+        "clicks": 12,
+        "sessions": 52,
+        "bounces": 19,
+        "conversions": 6,
+        "revenue": 68
+      }
+    ]
+  },
+  "significance": {
+    "z_ctr": {
+      "z": -0.5047377763113962,
+      "p": 1.613743016608238
+    },
+    "z_cr": {
+      "z": -0.580313241013163,
+      "p": 1.5617033189294314
+    },
+    "z_br": {
+      "z": 1.5813880160521514,
+      "p": 1.1137893564838084
+    },
+    "t_arpu": {
+      "t": -1.6765795114286384,
+      "p": 1.093624689974183
+    }
+  },
+  "generatedAt": "2025-08-31T11:53:08.567Z"
+}
